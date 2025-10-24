@@ -1,0 +1,22 @@
+{
+  "name": "service-b",
+  "version": "1.0.0",
+  "description": "Data Processing Service for Docker/K8s Demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["microservices", "docker", "kubernetes"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
